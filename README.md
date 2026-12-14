@@ -2,7 +2,7 @@
 
 **Your destination. Your data. Your crypto.**
 
-[Visit uirsim](https://esimcrypto.shop/) · [Find my eSIM](https://esimcrypto.shop/find-plan) · [All destinations](https://esimcrypto.shop/destinations) · [راهنمای فارسی](ABOUT.fa.md)
+[Visit uirsim](https://esimcrypto.shop/) · [Find my eSIM](https://esimcrypto.shop/find-plan) · [All destinations](https://esimcrypto.shop/destinations)
 
 uirsim is a travel eSIM store for people who want to buy prepaid mobile data with cryptocurrency. Explore country and regional options, compare data allowances and validity, then pay using an available cryptocurrency and network from your own wallet or exchange.
 
